@@ -1,0 +1,9 @@
+{
+  "markdown.marp.themes": ["./themes/my-theme.css"],
+  "markdown.marp.exportType": "html",
+  "markdown.marp.exportOptions": {
+    "allowLocalFiles": true
+  },
+  "markdown.marp.enableHtml": true,
+  "markdown.marp.previewType": "reveal"
+}
